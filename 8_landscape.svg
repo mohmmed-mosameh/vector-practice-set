@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" width="1000" height="700">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b1055"/>
+      <stop offset="0.45" stop-color="#7597de"/>
+      <stop offset="0.7" stop-color="#ff8c69"/>
+      <stop offset="1" stop-color="#ffd194"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff4d6"/>
+      <stop offset="0.6" stop-color="#ffcf6e"/>
+      <stop offset="1" stop-color="#ff9a52"/>
+    </radialGradient>
+    <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5b3a8e"/>
+      <stop offset="1" stop-color="#3a2166"/>
+    </linearGradient>
+    <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7d4fa8"/>
+      <stop offset="1" stop-color="#553a80"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffb27a"/>
+      <stop offset="0.5" stop-color="#9a6ab0"/>
+      <stop offset="1" stop-color="#3a2166"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1a44"/>
+      <stop offset="1" stop-color="#160d29"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1000" height="460" fill="url(#sky)"/>
+  <!-- Sun -->
+  <circle cx="500" cy="330" r="105" fill="url(#sun)"/>
+  <!-- Stars -->
+  <g fill="#fff" opacity="0.8">
+    <circle cx="90" cy="60" r="2.5"/><circle cx="200" cy="110" r="1.8"/>
+    <circle cx="330" cy="55" r="2"/><circle cx="700" cy="70" r="2.2"/>
+    <circle cx="850" cy="120" r="1.6"/><circle cx="920" cy="50" r="2.4"/>
+    <circle cx="150" cy="180" r="1.5"/><circle cx="780" cy="180" r="1.5"/>
+  </g>
+  <!-- Clouds -->
+  <g fill="#ffd9c0" opacity="0.55">
+    <ellipse cx="200" cy="250" rx="90" ry="20"/>
+    <ellipse cx="800" cy="220" rx="110" ry="24"/>
+  </g>
+
+  <!-- Mountains back -->
+  <path d="M0 460 L180 260 L340 460 Z" fill="url(#m2)"/>
+  <path d="M300 460 L520 220 L760 460 Z" fill="url(#m1)"/>
+  <path d="M650 460 L850 280 L1000 460 Z" fill="url(#m2)"/>
+  <!-- Snow caps -->
+  <path d="M520 220 L560 268 L520 258 L482 275 Z" fill="#f3e9ff"/>
+
+  <!-- Water -->
+  <rect y="460" width="1000" height="240" fill="url(#water)"/>
+  <!-- Sun reflection -->
+  <g fill="#ffe0b0" opacity="0.4">
+    <rect x="440" y="480" width="120" height="10" rx="5"/>
+    <rect x="450" y="510" width="100" height="10" rx="5"/>
+    <rect x="460" y="545" width="80" height="9" rx="4"/>
+    <rect x="470" y="580" width="60" height="8" rx="4"/>
+  </g>
+
+  <!-- Foreground hills -->
+  <path d="M0 700 L0 560 Q250 500 500 560 T1000 550 L1000 700 Z" fill="url(#hill)"/>
+  <!-- Trees (silhouette) -->
+  <g fill="#0f0820">
+    <path d="M120 560 l22 -70 l22 70 z"/><rect x="138" y="558" width="8" height="24"/>
+    <path d="M170 566 l18 -55 l18 55 z"/><rect x="184" y="564" width="6" height="20"/>
+    <path d="M840 552 l24 -78 l24 78 z"/><rect x="860" y="550" width="8" height="26"/>
+  </g>
+</svg>

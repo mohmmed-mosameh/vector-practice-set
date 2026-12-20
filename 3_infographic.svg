@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1130" width="800" height="1130">
+  <defs>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f2027"/>
+      <stop offset="0.5" stop-color="#203a43"/>
+      <stop offset="1" stop-color="#2c5364"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00c6ff"/>
+      <stop offset="1" stop-color="#0072ff"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#43e97b"/>
+      <stop offset="1" stop-color="#38f9d7"/>
+    </linearGradient>
+    <style>
+      .t{font-family:'Segoe UI',Arial,sans-serif;}
+    </style>
+  </defs>
+
+  <rect width="800" height="1130" fill="#f5f9fc"/>
+
+  <!-- Header -->
+  <rect width="800" height="230" fill="url(#hdr)"/>
+  <text class="t" x="400" y="110" font-size="52" font-weight="bold" fill="#fff" text-anchor="middle">ARTIFICIAL INTELLIGENCE</text>
+  <text class="t" x="400" y="165" font-size="30" fill="#00c6ff" text-anchor="middle" letter-spacing="6">BY THE NUMBERS · 2026</text>
+
+  <!-- Stat 1: donut -->
+  <g transform="translate(180,400)">
+    <circle r="95" fill="none" stroke="#dfe9f0" stroke-width="26"/>
+    <circle r="95" fill="none" stroke="url(#ring)" stroke-width="26"
+            stroke-dasharray="447 597" stroke-linecap="round" transform="rotate(-90)"/>
+    <text class="t" y="6" font-size="46" font-weight="bold" fill="#203a43" text-anchor="middle">75%</text>
+    <text class="t" y="40" font-size="18" fill="#5a6b73" text-anchor="middle">of companies</text>
+  </g>
+  <text class="t" x="470" y="365" font-size="26" font-weight="bold" fill="#203a43">Adoption</text>
+  <text class="t" x="470" y="400" font-size="19" fill="#5a6b73">75% of businesses now use</text>
+  <text class="t" x="470" y="428" font-size="19" fill="#5a6b73">AI in at least one function.</text>
+
+  <!-- Stat 2: bars -->
+  <text class="t" x="80" y="580" font-size="26" font-weight="bold" fill="#203a43">Daily AI Users (Billions)</text>
+  <g transform="translate(90,780)">
+    <line x1="0" y1="0" x2="620" y2="0" stroke="#c4d3dc" stroke-width="2"/>
+    <rect x="30"  y="-70"  width="90" height="70"  fill="url(#bar)"/>
+    <rect x="180" y="-115" width="90" height="115" fill="url(#bar)"/>
+    <rect x="330" y="-150" width="90" height="150" fill="url(#bar)"/>
+    <rect x="480" y="-185" width="90" height="185" fill="url(#bar)"/>
+    <text class="t" x="75"  y="25" font-size="18" fill="#5a6b73" text-anchor="middle">2023</text>
+    <text class="t" x="225" y="25" font-size="18" fill="#5a6b73" text-anchor="middle">2024</text>
+    <text class="t" x="375" y="25" font-size="18" fill="#5a6b73" text-anchor="middle">2025</text>
+    <text class="t" x="525" y="25" font-size="18" fill="#5a6b73" text-anchor="middle">2026</text>
+    <text class="t" x="75"  y="-82"  font-size="18" fill="#0072ff" text-anchor="middle" font-weight="bold">0.9</text>
+    <text class="t" x="225" y="-127" font-size="18" fill="#0072ff" text-anchor="middle" font-weight="bold">1.6</text>
+    <text class="t" x="375" y="-162" font-size="18" fill="#0072ff" text-anchor="middle" font-weight="bold">2.3</text>
+    <text class="t" x="525" y="-197" font-size="18" fill="#0072ff" text-anchor="middle" font-weight="bold">3.1</text>
+  </g>
+
+  <!-- Stat 3 & 4: cards -->
+  <g transform="translate(80,850)">
+    <rect width="290" height="180" rx="20" fill="#fff" stroke="#e3edf3"/>
+    <text class="t" x="145" y="80" font-size="56" font-weight="bold" fill="#0072ff" text-anchor="middle">$1.8T</text>
+    <text class="t" x="145" y="120" font-size="20" fill="#5a6b73" text-anchor="middle">projected market</text>
+    <text class="t" x="145" y="146" font-size="20" fill="#5a6b73" text-anchor="middle">value by 2030</text>
+  </g>
+  <g transform="translate(430,850)">
+    <rect width="290" height="180" rx="20" fill="#fff" stroke="#e3edf3"/>
+    <text class="t" x="145" y="80" font-size="56" font-weight="bold" fill="#43e97b" text-anchor="middle">40%</text>
+    <text class="t" x="145" y="120" font-size="20" fill="#5a6b73" text-anchor="middle">of work hours</text>
+    <text class="t" x="145" y="146" font-size="20" fill="#5a6b73" text-anchor="middle">AI-assisted</text>
+  </g>
+
+  <text class="t" x="400" y="1095" font-size="16" fill="#9aacb5" text-anchor="middle">Source: illustrative figures for design purposes</text>
+</svg>

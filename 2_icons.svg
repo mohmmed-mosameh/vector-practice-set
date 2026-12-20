@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6c5ce7"/>
+      <stop offset="1" stop-color="#a29bfe"/>
+    </linearGradient>
+    <style>
+      .ln{fill:none;stroke:#ffffff;stroke-width:9;stroke-linecap:round;stroke-linejoin:round;}
+      .cap{font-family:Arial, sans-serif;font-size:22px;fill:#4a4a68;text-anchor:middle;font-weight:600;}
+    </style>
+  </defs>
+  <rect width="900" height="640" fill="#f4f3ff"/>
+
+  <!-- Row 1 -->
+  <g transform="translate(80,60)">
+    <rect width="180" height="180" rx="36" fill="url(#tile)"/>
+    <!-- Phone -->
+    <path class="ln" d="M62 55 q-10 -5 -18 5 l-8 12 q-6 9 0 20 q22 44 66 66 q11 6 20 0 l12 -8 q10 -8 5 -18 l-12 -22 q-5 -9 -16 -5 l-14 5 q-20 -14 -30 -34 l5 -14 q4 -11 -5 -16 z"/>
+  </g>
+  <g transform="translate(360,60)">
+    <rect width="180" height="180" rx="36" fill="url(#tile)"/>
+    <!-- Mail -->
+    <rect class="ln" x="38" y="52" width="104" height="76" rx="10"/>
+    <path class="ln" d="M40 58 L90 96 L140 58"/>
+  </g>
+  <g transform="translate(640,60)">
+    <rect width="180" height="180" rx="36" fill="url(#tile)"/>
+    <!-- Camera -->
+    <path class="ln" d="M40 66 h22 l12 -16 h32 l12 16 h22 q10 0 10 10 v50 q0 10 -10 10 h-100 q-10 0 -10 -10 v-50 q0 -10 10 -10 z"/>
+    <circle class="ln" cx="90" cy="98" r="22"/>
+  </g>
+
+  <text class="cap" x="170" y="278">Phone</text>
+  <text class="cap" x="450" y="278">Mail</text>
+  <text class="cap" x="730" y="278">Camera</text>
+
+  <!-- Row 2 -->
+  <g transform="translate(80,320)">
+    <rect width="180" height="180" rx="36" fill="url(#tile)"/>
+    <!-- Home -->
+    <path class="ln" d="M40 92 L90 48 L140 92"/>
+    <path class="ln" d="M52 88 v46 h76 v-46"/>
+    <rect class="ln" x="80" y="102" width="20" height="32"/>
+  </g>
+  <g transform="translate(360,320)">
+    <rect width="180" height="180" rx="36" fill="url(#tile)"/>
+    <!-- Search -->
+    <circle class="ln" cx="80" cy="80" r="34"/>
+    <line class="ln" x1="106" y1="106" x2="140" y2="140"/>
+  </g>
+  <g transform="translate(640,320)">
+    <rect width="180" height="180" rx="36" fill="url(#tile)"/>
+    <!-- Settings gear -->
+    <circle class="ln" cx="90" cy="90" r="24"/>
+    <path class="ln" d="M90 40 v14 M90 126 v14 M40 90 h14 M126 90 h14 M55 55 l10 10 M115 115 l10 10 M125 55 l-10 10 M65 115 l-10 10"/>
+  </g>
+
+  <text class="cap" x="170" y="538">Home</text>
+  <text class="cap" x="450" y="538">Search</text>
+  <text class="cap" x="730" y="538">Settings</text>
+</svg>
